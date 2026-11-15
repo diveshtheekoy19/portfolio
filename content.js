@@ -45,8 +45,8 @@ window.PORTFOLIO = {
     {
       role: "Cashier and Fast Food Operator (part-time)",
       organisation: "Burger King, Grand Baie",
-      period: "Jun 2026 to Present",
-      summary: "Handle customer transactions accurately and efficiently. Prepare food to company standards and hygiene protocols."
+      period: "Jun 2026 to Nov 2026",
+      summary: "Handled customer transactions accurately and efficiently. Prepared food to company standards and hygiene protocols."
     },
     {
       role: "Security Guard",
