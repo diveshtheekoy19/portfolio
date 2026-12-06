@@ -155,6 +155,12 @@ window.PORTFOLIO = {
 
   projects: [
     {
+      title: "Vulnerability Assessment Lab",
+      summary: "Audited a Windows laptop for security weaknesses: mapped open ports and listening services with PowerShell, reviewed Windows Firewall rules and outdated software, researched a critical CVE (CVSS 9.3) on the NVD, and wrote a prioritised remediation plan. Lab assessment, Polytechnics Mauritius (Dec 2026).",
+      tags: ["PowerShell", "Windows Firewall", "NVD", "CVE/CVSS", "Risk prioritisation"],
+      link: ""
+    },
+    {
       title: "Life Powered by Tech",
       summary: "A community map where people in Mauritius report flooded or blocked roads during cyclones and heavy rain, with photos. Built for the IET \"Life Powered by Tech\" hackathon. Security built in: database row-level security, secret keys kept on the server only, email and password login, and rate limiting based on a hashed IP address to stop spam.",
       tags: ["Next.js", "TypeScript", "Supabase", "Security"],
@@ -182,7 +188,7 @@ window.PORTFOLIO = {
   ],
 
   skills: [
-    { group: "Cybersecurity", items: ["Ethical hacking", "Intrusion prevention (IPS)", "SQL injection prevention", "Capture the Flag"] },
+    { group: "Cybersecurity", items: ["Vulnerability assessment (CVE/CVSS)", "Firewall review", "Ethical hacking", "Intrusion prevention (IPS)", "SQL injection prevention", "Capture the Flag"] },
     { group: "Programming", items: ["C programming (Code::Blocks)", "HTML", "SQL & MySQL"] },
     { group: "Networking", items: ["Cisco Packet Tracer", "Network design", "Configuration", "Troubleshooting"] }
   ],
