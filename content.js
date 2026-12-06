@@ -161,12 +161,6 @@ window.PORTFOLIO = {
       link: ""
     },
     {
-      title: "Life Powered by Tech",
-      summary: "A community map where people in Mauritius report flooded or blocked roads during cyclones and heavy rain, with photos. Built for the IET \"Life Powered by Tech\" hackathon. Security built in: database row-level security, secret keys kept on the server only, email and password login, and rate limiting based on a hashed IP address to stop spam.",
-      tags: ["Next.js", "TypeScript", "Supabase", "Security"],
-      link: "https://life-power-by-tech.vercel.app"
-    },
-    {
       title: "Enterprise network lab (Cisco Packet Tracer)",
       summary: "Built and configured Cisco router and switch networks: data and voice VLANs, VLAN trunking across three switches, CDP/LLDP device discovery, and NAT/PAT to give a private network internet access through a simulated ISP. Tested with show commands and pings, then assessed the security risks, such as discovery protocols leaking device details. Pair project, Polytechnics Mauritius (Nov 2025).",
       tags: ["Cisco Packet Tracer", "VLANs", "NAT/PAT", "CDP/LLDP", "Network security"],
@@ -178,12 +172,6 @@ window.PORTFOLIO = {
         { src: "img/lab-lldp.png", caption: "LLDP with data and voice VLANs for an IP phone" },
         { src: "img/lab-cdp.png", caption: "CDP neighbour discovery between two routers and a switch" }
       ]
-    },
-    {
-      title: "Blackjack game",
-      summary: "A full blackjack game in the browser: betting chips, hit, stand, double down, splitting pairs and insurance, with a six-deck shoe and keyboard shortcuts. Works on desktop and phone.",
-      tags: ["React", "TypeScript", "Vite"],
-      link: "https://blackjack-one-teal.vercel.app"
     }
   ],
 

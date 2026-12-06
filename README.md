@@ -7,7 +7,7 @@ My personal portfolio website. I'm a Diploma in IT (Cybersecurity) student at Po
 ## What's on it
 
 - Education and work experience
-- Projects: Life Powered by Tech (hackathon), an enterprise network lab in Cisco Packet Tracer, and a Blackjack game
+- Projects: a vulnerability assessment lab and an enterprise network lab in Cisco Packet Tracer
 - Certificates and skills
 - Contact links
 
