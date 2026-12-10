@@ -356,6 +356,43 @@
   window.addEventListener("resize", onScroll);
   onScroll();
 
+  /* ---------- Zoom (like the zoom slider in Word) ---------- */
+
+  var zoomLevel = 100;
+  try {
+    var savedZoom = parseInt(localStorage.getItem("site-zoom"), 10);
+    if (savedZoom >= 50 && savedZoom <= 200) zoomLevel = savedZoom;
+  } catch (e) {}
+
+  function setZoom(level) {
+    level = Math.max(50, Math.min(200, Math.round(level / 10) * 10));
+    var root = document.documentElement;
+    var scrollable = root.scrollHeight - window.innerHeight;
+    var position = scrollable > 0 ? window.scrollY / scrollable : 0;
+
+    zoomLevel = level;
+    if (level === 100) root.style.removeProperty("--zoom");
+    else root.style.setProperty("--zoom", level / 100);
+    $("zoom-range").value = level;
+    $("zoom-reset").textContent = level + "%";
+    $("zoom-out").disabled = level <= 50;
+    $("zoom-in").disabled = level >= 200;
+    try { localStorage.setItem("site-zoom", level); } catch (e) {}
+
+    // Keep the reader at the same place in the page.
+    var behavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, position * (root.scrollHeight - window.innerHeight));
+    root.style.scrollBehavior = behavior;
+    window.dispatchEvent(new Event("resize"));
+  }
+
+  $("zoom-out").addEventListener("click", function () { setZoom(zoomLevel - 10); });
+  $("zoom-in").addEventListener("click", function () { setZoom(zoomLevel + 10); });
+  $("zoom-reset").addEventListener("click", function () { setZoom(100); });
+  $("zoom-range").addEventListener("input", function () { setZoom(parseInt(this.value, 10)); });
+  setZoom(zoomLevel);
+
   /* ---------- Theme ---------- */
 
   function toggleTheme() {
@@ -526,8 +563,9 @@
 
   hero.addEventListener("pointermove", function (event) {
     var box = hero.getBoundingClientRect();
-    pointer.tx = event.clientX - box.left;
-    pointer.ty = event.clientY - box.top;
+    var scale = zoomLevel / 100;
+    pointer.tx = (event.clientX - box.left) / scale;
+    pointer.ty = (event.clientY - box.top) / scale;
   });
   hero.addEventListener("pointerleave", function () {
     pointer.tx = -9999;

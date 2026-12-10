@@ -24,6 +24,9 @@
       try { saved = localStorage.getItem("site-theme"); } catch (e) {}
       document.documentElement.dataset.theme = saved || "dark";
       document.documentElement.classList.add("js");
+      var zoom = null;
+      try { zoom = parseInt(localStorage.getItem("site-zoom"), 10); } catch (e) {}
+      if (zoom >= 50 && zoom <= 200 && zoom !== 100) document.documentElement.style.setProperty("--zoom", zoom / 100);
     })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -121,6 +124,13 @@
     </figure>
     <button class="btn-ghost lightbox-close" type="button" aria-label="Close">Close ✕</button>
   </dialog>
+
+  <div class="zoom" id="zoom" role="group" aria-label="Page zoom">
+    <button type="button" id="zoom-out" aria-label="Zoom out">&minus;</button>
+    <input type="range" id="zoom-range" min="50" max="200" step="10" value="100" aria-label="Zoom level">
+    <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+    <button type="button" id="zoom-reset" class="zoom-value" title="Reset to 100%">100%</button>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
