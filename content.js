@@ -155,6 +155,12 @@ window.PORTFOLIO = {
 
   projects: [
     {
+      title: "Virtualised Backup File Server",
+      summary: "Deployed an Ubuntu Linux virtual machine in VirtualBox and set it up as a network file server for backups: configured the hostname, users and updates, created a shared backup folder with Samba, gave one user read/write access and another read-only, then backed up files from the Windows host and tested the permissions. Pair project, Polytechnics Mauritius (Dec 2026).",
+      tags: ["VirtualBox", "Ubuntu Linux", "Samba", "User permissions", "Backups"],
+      link: ""
+    },
+    {
       title: "Vulnerability Assessment Lab",
       summary: "Audited a Windows laptop for security weaknesses: mapped open ports and listening services with PowerShell, reviewed Windows Firewall rules and outdated software, researched a critical CVE (CVSS 9.3) on the NVD, and wrote a prioritised remediation plan. Lab assessment, Polytechnics Mauritius (Dec 2026).",
       tags: ["PowerShell", "Windows Firewall", "NVD", "CVE/CVSS", "Risk prioritisation"],
@@ -177,6 +183,7 @@ window.PORTFOLIO = {
 
   skills: [
     { group: "Cybersecurity", items: ["Vulnerability assessment (CVE/CVSS)", "Firewall review", "Ethical hacking", "Intrusion prevention (IPS)", "SQL injection prevention", "Capture the Flag"] },
+    { group: "Systems administration", items: ["Virtual machines (VirtualBox)", "Ubuntu Linux", "User permissions", "Samba file sharing", "Backups"] },
     { group: "Programming", items: ["C programming (Code::Blocks)", "HTML", "SQL & MySQL"] },
     { group: "Networking", items: ["Cisco Packet Tracer", "Network design", "Configuration", "Troubleshooting"] }
   ],
