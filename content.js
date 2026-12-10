@@ -35,7 +35,7 @@ window.PORTFOLIO = {
     {
       degree: "School Certificate (SC)",
       school: "Universal College, Riviere du Rempart",
-      period: "2016 to 2023",
+      period: "2016 to 2022",
       details: "Credits in Mathematics, Additional Mathematics and Computer Science."
     }
   ],
