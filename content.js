@@ -18,6 +18,10 @@ window.PORTFOLIO = {
   location: "Pamplemousses",
   intro: "Diploma in IT (Cybersecurity) student at Polytechnics Mauritius. Passionate about ethical hacking and intrusion prevention systems. Skilled in identifying vulnerabilities and building practical solutions.",
 
+  // Internship availability, shown at the top of the page and in Contact.
+  // Leave what as "" to hide it.
+  availability: { what: "3-month internship", from: "January 2027" },
+
   // To show a job, replace null with:
   // { role: "Job title", organisation: "Company", since: "", summary: "" }
   current: null,

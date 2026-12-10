@@ -42,7 +42,8 @@
   var facts = [
     ["Currently at", data.current && data.current.organisation],
     ["Studying", latest && latest.degree, latest && latest.campus],
-    ["Lives in", data.location]
+    ["Lives in", data.location],
+    ["Available for", data.availability && data.availability.what, data.availability && data.availability.from && "From " + data.availability.from]
   ];
   facts.forEach(function (fact) {
     if (!fact[1]) return;
@@ -246,6 +247,11 @@
   /* ---------- Contact ---------- */
 
   var contact = data.contact || {};
+  if (data.availability && data.availability.what) {
+    $("contact-kicker").textContent = "Open to a " + data.availability.what +
+      (data.availability.from ? " from " + data.availability.from : "");
+  }
+
   var mail = $("contact-mail");
   mail.textContent = contact.email;
   mail.href = "mailto:" + contact.email;
