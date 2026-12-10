@@ -203,7 +203,7 @@ window.PORTFOLIO = {
     studentEmail: "dtheekoy.student2024@poly.ac.mu",
     phone: "5818 3194",
     linkedin: "https://www.linkedin.com/in/diveshanand-theekoy/",
-    github: "https://github.com/diveshtheekoy19",
+    github: "",
     tryhackme: "https://tryhackme.com/p/diveshtheekoy56"
   }
 };
