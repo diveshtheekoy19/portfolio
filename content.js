@@ -166,7 +166,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Vulnerability Assessment Lab",
-      summary: "Audited a Windows laptop for security weaknesses: mapped open ports and listening services with PowerShell, reviewed Windows Firewall rules and outdated software, researched a critical CVE (CVSS 9.3) on the NVD, and wrote a prioritised remediation plan. Lab assessment, Polytechnics Mauritius (Dec 2026).",
+      summary: "Audited a Windows laptop for security weaknesses: mapped open ports and listening services with PowerShell, reviewed Windows Firewall rules and outdated software, researched a critical CVE (CVSS 9.3) on the NVD, and wrote a prioritised remediation plan. Polytechnics Mauritius (Dec 2026).",
       tags: ["PowerShell", "Windows Firewall", "NVD", "CVE/CVSS", "Risk prioritisation"],
       link: ""
     },
