@@ -156,7 +156,7 @@ window.PORTFOLIO = {
   projects: [
     {
       title: "Virtualised Backup File Server",
-      summary: "Deployed an Ubuntu Linux virtual machine in VirtualBox and set it up as a network file server for backups: configured the hostname, users and updates, created a shared backup folder with Samba, gave one user read/write access and another read-only, then backed up files from the Windows host and tested the permissions. Pair project, Polytechnics Mauritius (Dec 2026).",
+      summary: "Deployed an Ubuntu Linux virtual machine in VirtualBox and set it up as a network file server for backups: configured the hostname, users and updates, created a shared backup folder with Samba, gave one user read/write access and another read-only, then backed up files from the Windows host and tested the permissions. Polytechnics Mauritius (Dec 2026).",
       tags: ["VirtualBox", "Ubuntu Linux", "Samba", "User permissions", "Backups"],
       link: ""
     },
@@ -168,7 +168,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Enterprise network lab (Cisco Packet Tracer)",
-      summary: "Built and configured Cisco router and switch networks: data and voice VLANs, VLAN trunking across three switches, CDP/LLDP device discovery, and NAT/PAT to give a private network internet access through a simulated ISP. Tested with show commands and pings, then assessed the security risks, such as discovery protocols leaking device details. Pair project, Polytechnics Mauritius (Nov 2025).",
+      summary: "Built and configured Cisco router and switch networks: data and voice VLANs, VLAN trunking across three switches, CDP/LLDP device discovery, and NAT/PAT to give a private network internet access through a simulated ISP. Tested with show commands and pings, then assessed the security risks, such as discovery protocols leaking device details. Polytechnics Mauritius (Nov 2025).",
       tags: ["Cisco Packet Tracer", "VLANs", "NAT/PAT", "CDP/LLDP", "Network security"],
       link: "",
       // Screenshots shown as a small gallery. Click one to enlarge it.
