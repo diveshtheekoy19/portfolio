@@ -70,6 +70,12 @@ window.PORTFOLIO = {
       group: "Technology & Cybersecurity",
       items: [
         {
+          title: "Introduction to Cybersecurity",
+          issuer: "Cisco Networking Academy",
+          date: "Dec 2026",
+          type: "In progress"
+        },
+        {
           title: "Capture the Flag: Hack the Campus",
           issuer: "Middlesex University",
           date: "Sep 2026",
