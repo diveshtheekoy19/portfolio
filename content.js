@@ -20,7 +20,7 @@ window.PORTFOLIO = {
 
   // Internship availability, shown at the top of the page and in Contact.
   // Leave what as "" to hide it.
-  availability: { what: "3-month internship", from: "February 2027" },
+  availability: { what: "6-month internship", from: "February 2027" },
 
   // To show a job, replace null with:
   // { role: "Job title", organisation: "Company", since: "", summary: "" }
